@@ -36,3 +36,19 @@ Create an evidence-preserving capability intake. Do not treat summaries, target 
 - Read `references/capability-routing.md` when mapping extracted material.
 - Use `assets/ingestion-report-template.md` and `assets/capability-manifest-template.yaml` as output skeletons.
 - Run `ruby scripts/validate_capability_manifest.rb <manifest.yaml>` after creating a manifest.
+
+## Try the validator
+
+From the directory containing this file, run each command separately:
+
+```sh
+ruby scripts/validate_capability_manifest.rb examples/capability-manifest.valid.yaml
+```
+
+The fictional reading list example prints `valid: 1 capabilities` and exits 0.
+
+```sh
+ruby scripts/validate_capability_manifest.rb examples/capability-manifest.invalid.yaml
+```
+
+The second file omits only `primary_owner`. It prints `capability 0 missing: primary_owner` and exits 1. The validator checks structure, not whether the capability works.

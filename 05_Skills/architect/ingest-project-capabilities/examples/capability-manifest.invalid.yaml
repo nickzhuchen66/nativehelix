@@ -1,0 +1,9 @@
+schema_version: "0.2"
+capabilities:
+  - id: reading-list-export
+    name: Export a reading list as CSV
+    capability_class: technical
+    consulted_roles: [AI-Native CPO]
+    implementation_maturity: concept
+    transfer_maturity: single_project
+    evidence_scope: Fictional reading list design only.
